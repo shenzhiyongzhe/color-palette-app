@@ -4,7 +4,7 @@ import chroma from 'chroma-js';
 export const generateRandomColor = () => {
   const hex = chroma.random().hex();
   return {
-    id: crypto.randomUUID(),
+    id: 'color-' + Date.now().toString(36) + '-' + Math.random().toString(36).substring(2, 9),
     hex: hex,
     locked: false,
   };
